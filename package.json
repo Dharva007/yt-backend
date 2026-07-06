@@ -1,0 +1,17 @@
+{
+  "name": "stiming-web",
+  "version": "1.0.0",
+  "description": "backend webstriming ",
+  "keywords": [
+    "javascript",
+    "backend",
+    "striming"
+  ],
+  "license": "ISC",
+  "author": "Dhruv devmurari",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
