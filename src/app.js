@@ -16,5 +16,13 @@ app.use(express.static('public'));
 app.use(cookieParser());
 
 
+// Routes import 
+import userRoutes from './routes/user.routes.js';
 
-const { app }
+
+
+// Routes declaration
+app.use("/api/v1/users", userRoutes);
+
+
+export { app };

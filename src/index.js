@@ -1,6 +1,7 @@
 import dotenv from "dotenv";
 import dns from "dns";
 import connectDB from "./db/index.js";
+import { app } from "./app.js";
 
 dns.setDefaultResultOrder("ipv4first");
 try {
@@ -13,12 +14,12 @@ dotenv.config({
   path: "./.env"
 }); 
 
-connectDB( () => { 
+connectDB()
+.then(() => {
   app.listen(process.env.PORT || 8000, () => {
     console.log(`Server is running on port ${process.env.PORT || 8000}`);
   })
 })
-.then()
 .catch((error) => { 
   console.log("MongoDB connection failed:", error);
 })
